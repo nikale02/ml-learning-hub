@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>ML Learning Hub</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#17243a;--line:#26364e;--text:#e8eef8;--muted:#9aabc2;--accent:#77a9ff;--green:#57d6a0;--yellow:#f3c969;--red:#ff7f87;--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -20%,#1b3150 0,transparent 45%),var(--bg);color:var(--text);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:270px 1fr;min-height:100vh}.sidebar{background:#0d1727;border-right:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh;overflow:auto}.brand{display:flex;align-items:center;gap:12px;padding:4px 10px 24px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#79adff,#8b7bff);display:grid;place-items:center;color:#071222;font-weight:900}.brand strong{display:block;font-size:16px}.brand small{color:var(--muted)}.navlabel{color:#70839f;text-transform:uppercase;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:14px 12px 7px}.nav button{display:flex;width:100%;gap:11px;align-items:center;text-align:left;background:transparent;color:#aebbd0;border:0;padding:10px 12px;border-radius:11px;margin:2px 0}.nav button:hover,.nav button.active{background:#1b2b43;color:white}.nav .ico{width:20px;text-align:center}.sidefoot{margin-top:24px;padding:14px;border:1px solid var(--line);border-radius:14px;color:var(--muted);font-size:12px}.main{min-width:0;padding:30px clamp(18px,4vw,58px) 60px;max-width:1500px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:26px}.eyebrow{color:var(--accent);font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:1.5px}.h1{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-1.3px;margin:5px 0 8px}.muted{color:var(--muted)}.pill{border:1px solid #34506f;border-radius:99px;padding:6px 11px;color:#b9d1f6;font-size:12px;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(23,36,58,.96),rgba(16,28,46,.96));border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}.span8{grid-column:span 8}.span4{grid-column:span 4}.span6{grid-column:span 6}.span12{grid-column:span 12}.stat{font-size:30px;font-weight:800;letter-spacing:-1px}.statlabel{font-size:12px;color:var(--muted)}.progress{height:8px;background:#26364e;border-radius:20px;overflow:hidden}.progress>i{display:block;height:100%;background:linear-gradient(90deg,#69a5ff,#69dfb4);width:0;transition:width .25s}.btn{border:1px solid #3a5678;background:#203653;color:#eaf2ff;padding:10px 15px;border-radius:11px;font-weight:700}.btn:hover{filter:brightness(1.15)}.btn.primary{background:linear-gradient(120deg,#75aaff,#8b8bff);border:0;color:#091426}.btn.ghost{background:transparent}.btn.small{padding:7px 10px;font-size:12px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 12px}.sectionhead h2{margin:0;font-size:19px}.module{display:flex;align-items:center;gap:13px}.moduleicon{width:42px;height:42px;border-radius:13px;background:#223a5a;display:grid;place-items:center;font-size:19px}.module h3{margin:0;font-size:15px}.module p{margin:2px 0 0;color:var(--muted);font-size:12px}.lessonrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 0;border-top:1px solid #26364e}.lessonrow:first-of-type{border-top:0}.tag{font-size:11px;color:#b8c9df;background:#20334d;border-radius:7px;padding:4px 7px}.tag.done{color:#7ee2b7;background:#173c37}.content{max-width:900px}.content h2{font-size:23px;margin:30px 0 10px;letter-spacing:-.4px}.content h3{font-size:17px;margin:22px 0 8px}.content p{color:#c6d2e3}.callout{border-left:3px solid var(--accent);background:#172a43;padding:13px 16px;border-radius:0 12px 12px 0;margin:15px 0}.formula{font-family:Georgia,serif;text-align:center;font-size:24px;letter-spacing:.3px;background:#0d192a;border:1px solid #293d59;border-radius:13px;padding:17px;margin:14px 0}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{background:#0e1a2b;border:1px solid var(--line);padding:14px;border-radius:13px}.mini strong{display:block;margin-bottom:5px}.mini p{font-size:13px;margin:0}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{color:#a9c1e1}.quizq{padding:17px 0;border-bottom:1px solid var(--line)}.quizq:last-child{border:0}.option{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border:1px solid #30445e;border-radius:10px;margin:7px 0;color:#cbd7e8;cursor:pointer}.option:hover{background:#1b2d46}.option input{margin-top:5px;accent-color:#83adff}.feedback{font-size:13px;margin-top:8px;padding:10px;border-radius:9px;background:#102d2b;color:#9be7c9}.feedback.bad{background:#38232a;color:#ffb1b5}.field{width:100%;background:#0d192a;color:var(--text);border:1px solid #334964;border-radius:11px;padding:11px;outline:none}.field:focus{border-color:var(--accent)}textarea.field{min-height:120px;resize:vertical}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.hidden{display:none!important}.checkline{display:flex;gap:10px;align-items:flex-start;padding:10px 0;color:#c7d4e5}.checkline input{accent-color:#68d5a5;margin-top:5px}.search{max-width:260px}.empty{padding:30px;text-align:center;color:var(--muted)}.footer{margin-top:35px;color:#70839a;font-size:12px;text-align:center}
+@media(max-width:850px){.app{grid-template-columns:1fr}.sidebar{position:relative;height:auto;padding:12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:4px 8px 10px}.nav{display:flex;overflow:auto;gap:4px}.navlabel,.sidefoot{display:none}.nav button{white-space:nowrap;width:auto;padding:8px 11px}.main{padding:22px 16px 45px}.span8,.span4,.span6{grid-column:span 12}.topbar{align-items:flex-start;flex-direction:column}.search{max-width:none;width:100%}}
+@media(max-width:520px){.twocol{grid-template-columns:1fr}.card{padding:16px}.stat{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">ML</div><div><strong>Learning Hub</strong><small>Machine Learning · WS 2026</small></div></div>
+ <div class="navlabel">Workspace</div>
+ <nav class="nav">
+  <button class="active" data-page="dashboard"><span class="ico">⌂</span> Dashboard</button>
+  <button data-page="lesson"><span class="ico">▤</span> Lezioni</button>
+  <button data-page="quiz"><span class="ico">✎</span> Quiz & verifiche</button>
+  <button data-page="notes"><span class="ico">▧</span> I miei appunti</button>
+  <button data-page="plan"><span class="ico">✓</span> Piano di studio</button>
+ </nav>
+ <div class="navlabel">Corso</div>
+ <nav class="nav">
+  <button data-page="lesson"><span class="ico">01</span> Lecture 1 · Introduction</button>
+  <button data-page="exercises"><span class="ico">⌘</span> Esercitazioni</button>
+ </nav>
+ <div class="sidefoot">I tuoi progressi e gli appunti vengono salvati in questo browser. Non serve un account.</div>
+</aside>
+<main class="main">
+ <div class="topbar"><div><div class="eyebrow">Il tuo spazio di studio</div><div class="h1" id="pageTitle">Bentornato al tuo corso.</div><div class="muted" id="pageSubtitle">Organizza le lezioni, verifica la comprensione e prepara l'esame.</div></div><input class="field search" id="search" placeholder="⌕ Cerca un argomento..." aria-label="Cerca un argomento"></div>
+
+ <section id="dashboard" class="page">
+  <div class="grid">
+   <div class="card span8">
+    <div class="eyebrow">Il percorso</div><h2 style="margin:5px 0">Un passo alla volta.</h2><p class="muted">Studia i concetti, prova a spiegarli con parole tue e consolida con gli esercizi.</p>
+    <div style="display:flex;justify-content:space-between;margin:20px 0 8px"><strong>Progresso complessivo</strong><strong id="progressText">0%</strong></div><div class="progress"><i id="progressBar"></i></div>
+    <div class="actions"><button class="btn primary" onclick="showPage('lesson')">Continua Lecture 1 →</button><button class="btn ghost" onclick="showPage('plan')">Apri piano di studio</button></div>
+   </div>
+   <div class="card span4"><div class="eyebrow">Obiettivo</div><div class="stat">Esame</div><p class="muted">Preparazione solida: teoria, matematica, esercizi e domande orali.</p><div class="tag">Livello ML: base · Matematica: avanzata</div></div>
+   <div class="card span4"><div class="stat" id="doneCount">0/11</div><div class="statlabel">Lezioni completate</div></div>
+   <div class="card span4"><div class="stat" id="quizScore">—</div><div class="statlabel">Ultimo risultato quiz</div></div>
+   <div class="card span4"><div class="stat" id="noteCount">0</div><div class="statlabel">Caratteri nei tuoi appunti</div></div>
+  </div>
+  <div class="sectionhead"><h2>Programma del corso</h2><span class="muted">Struttura di studio</span></div>
+  <div class="grid">
+   <div class="card span6"><div class="module"><div class="moduleicon">◎</div><div><h3>Fondamenti</h3><p>Lezioni 1–5 · Introduzione, Bayes, density estimation</p></div></div><div class="lessonrow"><span>01 · Introduction</span><span class="tag" id="tag-1">Da iniziare</span></div><div class="lessonrow"><span>02 · Bayes Decision Theory</span><span class="tag">Da studiare</span></div><div class="lessonrow"><span>03–05 · Probability Density Estimation</span><span class="tag">Da studiare</span></div></div>
+   <div class="card span6"><div class="module"><div class="moduleicon">⌁</div><div><h3>Modelli discriminativi</h3><p>Lezioni 6–10 · Regressione, classificatori, SVM</p></div></div><div class="lessonrow"><span>06 · Linear Discriminants</span><span class="tag">Da studiare</span></div><div class="lessonrow"><span>07 · Linear Regression</span><span class="tag">Da studiare</span></div><div class="lessonrow"><span>08 · Logistic Regression</span><span class="tag">Da studiare</span></div><div class="lessonrow"><span>09–10 · Support Vector Machines</span><span class="tag">Da studiare</span></div></div>
+   <div class="card span12"><div class="module"><div class="moduleicon">✳</div><div><h3>Deep Learning</h3><p>Lezione 11 · Neural Networks I</p></div></div></div>
+  </div>
+ </section>
+
+ <section id="lesson" class="page hidden">
+  <div class="content">
+   <div class="eyebrow">Lecture 1 · Introduction</div><h1 class="h1">Che cos'è il Machine Learning?</h1><p class="muted">RWTH Aachen · Machine Learning WS 2026 · Basato sulle slide della Lecture 1.</p>
+   <div class="callout"><strong>Obiettivo della lezione.</strong> Comprendere cosa significa apprendere dai dati, come si rappresenta un task, distinguere classification e regression e conoscere i principali paradigmi di apprendimento.</div>
+   <h2>1. L'idea fondamentale</h2>
+   <p>Immagina di voler costruire un programma che riconosca se un'email è spam. Scrivere a mano tutte le regole possibili è difficile: le email cambiano e non possiamo anticipare ogni formulazione. Nel Machine Learning forniamo esempi al sistema, affinché apprenda criteri utili dai dati.</p>
+   <div class="mini"><strong>Definizione dalle slide</strong><p><em>Statistical Machine Learning</em>: principi, metodi e algoritmi per apprendimento e predizione sulla base di evidenze passate (<em>past evidence</em>).</p></div>
+   <h3>Perché è utile?</h3><p>Il corso evidenzia applicazioni come riconoscimento vocale, traduzione automatica, computer vision, filtri antispam, rilevamento frodi, robotica, ricerca di informazioni e previsione finanziaria.</p>
+   <h2>2. Il modello matematico</h2>
+   <p>La slide 23 rappresenta un task tramite una funzione:</p><div class="formula">y = f(x; w)</div>
+   <div class="tablewrap"><table><thead><tr><th>Simbolo</th><th>Significato</th></tr></thead><tbody><tr><td><b>x</b></td><td>Input (caratteristiche osservate)</td></tr><tr><td><b>y</b></td><td>Output / predizione</td></tr><tr><td><b>f</b></td><td>Funzione o modello</td></tr><tr><td><b>w</b></td><td>Parametri appresi; caratterizzano la famiglia di funzioni</td></tr></tbody></table></div>
+   <div class="callout"><strong>Idea da ricordare per l'esame:</strong> il modello è scelto da una famiglia di funzioni e il processo di learning determina i parametri <b>w</b> sulla base dei dati e di un criterio di prestazione.</div>
+   <h3>Esempio illustrativo: prezzo di una casa</h3><p>Un modello lineare molto semplice potrebbe essere:</p><div class="formula">y = w₁x₁ + w₂x₂ + b</div><p>Se x₁ è la superficie e x₂ il numero di camere, il modello combina le caratteristiche per produrre una previsione numerica. I parametri sono appresi dai dati; nell'esempio numerico della lezione, valori ipotetici w₁=3000, w₂=10000, b=20000 e input (80,3) producono 290000.</p>
+   <h2>3. Classification vs Regression</h2>
+   <div class="twocol"><div class="mini"><strong>Classification · output discreto</strong><p>Il modello assegna un input a una classe: spam/non spam, cane/gatto, fraud/not fraud.</p></div><div class="mini"><strong>Regression · output continuo</strong><p>Il modello predice un valore numerico, ad esempio un prezzo o una temperatura.</p></div></div>
+   <p><b>Domanda guida:</b> devo scegliere una categoria oppure stimare una quantità numerica?</p>
+   <h2>4. Tipi di apprendimento</h2>
+   <div class="tablewrap"><table><thead><tr><th>Paradigma</th><th>Dati / feedback</th><th>Esempio</th></tr></thead><tbody><tr><td><b>Supervised</b></td><td>Dati con labels</td><td>Immagini con etichette cane/gatto</td></tr><tr><td><b>Unsupervised</b></td><td>Dati senza labels</td><td>Raggruppare suoni o siti web</td></tr><tr><td><b>Semi-supervised</b></td><td>Alcuni dati etichettati, altri no</td><td>Piccolo insieme di immagini annotate + molte non annotate</td></tr><tr><td><b>Reinforcement</b></td><td>Feedback / rewards</td><td>Agente che impara a giocare</td></tr></tbody></table></div>
+   <h2>5. Learning come ottimizzazione</h2>
+   <p>Le slide 30–31 sottolineano che spesso imparare significa risolvere un problema di ottimizzazione: cercare nello <em>hypothesis space</em> la funzione o i parametri <b>w</b> che offrono le prestazioni migliori secondo il criterio scelto.</p>
+   <div class="formula">Learning → Optimization → scelta dei parametri w</div>
+   <h2>6. Generalization e valutazione</h2>
+   <p>Non basta ricordare gli esempi di training. Vogliamo che il modello funzioni bene anche su dati nuovi: questa capacità è chiamata <b>generalization</b>. Le slide richiamano la distinzione tra training e test e sottolineano che una percentuale di accuratezza ha senso solo specificando su quali dati e quale task è stata misurata.</p>
+   <h2>7. Verifica personale</h2>
+   <p>Segna gli obiettivi che sai già padroneggiare. Il completamento viene salvato automaticamente.</p>
+   <label class="checkline"><input type="checkbox" class="goalcheck" data-goal="g1"> So spiegare con parole mie che cos'è il Machine Learning.</label>
+   <label class="checkline"><input type="checkbox" class="goalcheck" data-goal="g2"> So interpretare y = f(x; w) e spiegare il ruolo dei parametri.</label>
+   <label class="checkline"><input type="checkbox" class="goalcheck" data-goal="g3"> Distinguo classification e regression con esempi.</label>
+   <label class="checkline"><input type="checkbox" class="goalcheck" data-goal="g4"> Distinguo supervised, unsupervised, semi-supervised e reinforcement learning.</label>
+   <label class="checkline"><input type="checkbox" class="goalcheck" data-goal="g5"> So spiegare optimization, hypothesis space e generalization.</label>
+   <div class="actions"><button class="btn primary" onclick="showPage('quiz')">Metti alla prova la tua comprensione →</button><button class="btn" onclick="markLesson()">Segna Lecture 1 come completata</button></div>
+  </div>
+ </section>
+
+ <section id="quiz" class="page hidden">
+  <div class="content"><div class="eyebrow">Active recall</div><h1 class="h1">Quiz · Lecture 1</h1><p class="muted">Rispondi senza consultare gli appunti. Dopo la correzione vedrai spiegazioni e punteggio.</p>
+   <form id="quizForm">
+    <div id="quizQuestions"></div>
+    <div class="actions"><button class="btn primary" type="submit">Correggi il quiz</button><button class="btn ghost" type="button" onclick="resetQuiz()">Ricomincia</button></div>
+   </form><div id="quizResult" class="callout hidden" aria-live="polite"></div>
+   <h2>Domanda aperta da esame orale</h2><div class="mini"><strong>Scenario</strong><p>Devi costruire un algoritmo che riconosca se una fotografia contiene un gatto oppure un cane. Spiega: (1) input, (2) output, (3) che cosa apprende il modello, (4) perché è classification e non regression.</p></div>
+   <textarea class="field" id="oralAnswer" placeholder="Scrivi qui la tua risposta..."></textarea><div class="actions"><button class="btn" type="button" onclick="saveOral()">Salva la mia risposta</button><span class="muted" id="oralStatus"></span></div>
+  </div>
+ </section>
+
+ <section id="notes" class="page hidden">
+  <div class="content"><div class="eyebrow">Il tuo quaderno</div><h1 class="h1">I miei appunti</h1><p class="muted">Annota dubbi, intuizioni, formule da ripassare o domande da fare durante la prossima sessione.</p>
+   <label for="notesArea"><strong>Appunti personali · Lecture 1</strong></label><textarea class="field" id="notesArea" placeholder="Scrivi qui i tuoi appunti. Si salvano automaticamente in questo browser..."></textarea><p class="muted" id="saveStatus">Salvataggio locale attivo.</p>
+   <div class="callout">Suggerimento: prova a riscrivere ogni concetto con parole tue. Se non riesci a spiegarlo senza guardare le slide, è un buon candidato per il ripasso.</div>
+  </div>
+ </section>
+
+ <section id="plan" class="page hidden">
+  <div class="content"><div class="eyebrow">Organizzazione</div><h1 class="h1">Piano di studio</h1><p class="muted">Una checklist modificabile per tenere traccia del percorso. Le spunte restano salvate sul dispositivo.</p><div class="card" id="planList"></div></div>
+ </section>
+
+ <section id="exercises" class="page hidden">
+  <div class="content"><div class="eyebrow">Applicazione pratica</div><h1 class="h1">Esercitazioni del corso</h1><p class="muted">Indice iniziale ricavato dai materiali caricati. Aggiungeremo soluzioni guidate quando affronteremo ciascun argomento.</p>
+   <div class="card"><div class="lessonrow"><b>Exercise 1</b><span class="tag">Probability Density · GMM · EM</span></div><div class="lessonrow"><b>Exercise 2</b><span class="tag">Least Squares · Linear Classifiers · Regression</span></div><div class="lessonrow"><b>Exercise 3</b><span class="tag">Support Vector Machines</span></div></div>
+   <div class="callout">Le esercitazioni verranno collegate alle rispettive lezioni, così potrai passare dalla teoria all'applicazione senza perdere il filo.</div>
+  </div>
+ </section>
+ <div class="footer">ML Learning Hub · Materiale di studio personale · I dati restano nel browser tramite localStorage.</div>
+</main></div>
+<script>
+const lessons=["Introduction","Bayes Decision Theory","Probability Density Estimation I","Probability Density Estimation II","Probability Density Estimation III","Linear Discriminants","Linear Regression","Logistic Regression","Support Vector Machines I","Support Vector Machines II","Neural Networks I"];
+const questions=[
+{q:"Qual è l'obiettivo fondamentale del Machine Learning?",o:["Programmare manualmente tutte le regole possibili","Apprendere dai dati passati per svolgere compiti e fare previsioni","Memorizzare tutti i dati di training","Eliminare completamente gli errori"],a:1,e:"Il Machine Learning apprende criteri dai dati e dall'esperienza, anziché richiedere la programmazione manuale di tutte le regole."},
+{q:"Nella funzione y = f(x; w), che cosa rappresenta w?",o:["L'output del modello","I dati di test","I parametri che il modello deve apprendere","Il numero di esempi"],a:2,e:"w rappresenta i parametri che caratterizzano la famiglia di modelli e vengono determinati durante il learning."},
+{q:"Vogliamo prevedere il prezzo di una casa in euro. È un problema di:",o:["Classification","Regression","Unsupervised Learning","Reinforcement Learning"],a:1,e:"Il prezzo è un valore numerico continuo: è un problema di regression."},
+{q:"Abbiamo immagini senza etichette e vogliamo raggrupparle per somiglianza. Quale approccio scegliamo?",o:["Supervised Learning","Regression","Unsupervised Learning","Classification supervisionata"],a:2,e:"Non abbiamo labels e vogliamo scoprire automaticamente strutture nei dati: unsupervised learning."},
+{q:"Quale frase descrive meglio la generalization?",o:["Memorizzare perfettamente il training set","Funzionare bene anche su dati nuovi","Aumentare sempre il numero di parametri","Usare soltanto dati etichettati"],a:1,e:"Generalization è la capacità di mantenere buone prestazioni su esempi non usati per l'addestramento."}
+];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem("mlhub_"+k))??d}catch{return d}};
+const set=(k,v)=>localStorage.setItem("mlhub_"+k,JSON.stringify(v));
+function showPage(id){$$(".page").forEach(p=>p.classList.add("hidden"));$("#"+id).classList.remove("hidden");$$(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));const titles={dashboard:["Bentornato al tuo corso.","Organizza le lezioni, verifica la comprensione e prepara l'esame."],lesson:["Lecture 1 · Introduction","Appunti strutturati, formule e concetti fondamentali."],quiz:["Quiz & verifiche","Controlla ciò che hai capito con active recall."],notes:["I miei appunti","Il tuo quaderno personale di Machine Learning."],plan:["Piano di studio","Organizza il lavoro e monitora i progressi."],exercises:["Esercitazioni","Dalla teoria alla pratica."]};$("#pageTitle").textContent=titles[id][0];$("#pageSubtitle").textContent=titles[id][1];window.scrollTo({top:0,behavior:"smooth"});}
+$$(".nav button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+function renderQuiz(){ $("#quizQuestions").innerHTML=questions.map((q,i)=>`<div class="quizq"><b>${i+1}. ${q.q}</b>${q.o.map((o,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}"><span>${o}</span></label>`).join("")}<div id="fb${i}"></div></div>`).join("");}
+$("#quizForm").addEventListener("submit",e=>{e.preventDefault();let score=0,answered=0;questions.forEach((q,i)=>{let v=$(`input[name="q${i}"]:checked`);let fb=$("#fb"+i);if(v){answered++;if(+v.value===q.a)score++;fb.className=+v.value===q.a?"feedback":"feedback bad";fb.textContent=(+v.value===q.a?"Corretto. ":"Da rivedere. ")+q.e;}else{fb.className="feedback bad";fb.textContent="Non risposta. "+q.e;}});let pct=Math.round(score/questions.length*100);$("#quizResult").classList.remove("hidden");$("#quizResult").innerHTML=`<strong>Risultato: ${score}/${questions.length} (${pct}%)</strong><br>${pct>=80?"Ottimo lavoro: concetti ben consolidati.":pct>=60?"Buona base: rivedi le risposte errate e riprova.":"Usa gli errori come guida: ripassa la lezione e riprova."}`;set("quizScore",`${score}/${questions.length}`);updateStats();});
+function resetQuiz(){renderQuiz();$("#quizResult").classList.add("hidden");}
+function saveOral(){set("oral",$("#oralAnswer").value);$("#oralStatus").textContent="Risposta salvata ✓";}
+$("#oralAnswer").value=get("oral","");
+$("#notesArea").value=get("notes","");
+$("#notesArea").addEventListener("input",()=>{set("notes",$("#notesArea").value);$("#saveStatus").textContent="Salvato automaticamente ✓";updateStats();});
+function markLesson(){let done=get("done",[]);if(!done.includes(1))done.push(1);set("done",done);updateStats();alert("Lecture 1 segnata come completata!");}
+function updateStats(){let done=get("done",[]),pct=Math.round(done.length/11*100);$("#progressText").textContent=pct+"%";$("#progressBar").style.width=pct+"%";$("#doneCount").textContent=done.length+"/11";$("#quizScore").textContent=get("quizScore","—");$("#noteCount").textContent=$("#notesArea").value.length;$("#tag-1").textContent=done.includes(1)?"Completata":"Da iniziare";$("#tag-1").classList.toggle("done",done.includes(1));}
+function renderPlan(){let items=["Leggere e comprendere Lecture 1","Saper definire Statistical Machine Learning","Spiegare y = f(x; w) e i parametri","Distinguere classification e regression","Distinguere i quattro paradigmi di learning","Capire optimization, hypothesis space e generalization","Completare il quiz e rispondere alla domanda orale","Iniziare Lecture 2 · Bayes Decision Theory"];let saved=get("plan",[]);$("#planList").innerHTML=items.map((t,i)=>`<label class="checkline"><input type="checkbox" data-plan="${i}" ${saved.includes(i)?"checked":""}>${t}</label>`).join("");$$("[data-plan]").forEach(c=>c.addEventListener("change",()=>{let a=$$("[data-plan]:checked").map(x=>+x.dataset.plan);set("plan",a);}));}
+$("#search").addEventListener("input",e=>{let q=e.target.value.toLowerCase().trim();if(!q)return;let text=$("#lesson").innerText.toLowerCase();if(text.includes(q)){showPage("lesson");let h=[...$("#lesson").querySelectorAll("h2,h3")].find(x=>x.textContent.toLowerCase().includes(q));if(h)h.scrollIntoView({behavior:"smooth",block:"center"});}else if(q.includes("quiz"))showPage("quiz");});
+$$(".goalcheck").forEach(c=>{let a=get("goals",[]);c.checked=a.includes(c.dataset.goal);c.addEventListener("change",()=>{let v=$$(".goalcheck:checked").map(x=>x.dataset.goal);set("goals",v);});});
+renderQuiz();renderPlan();updateStats();
+</script>
+</body></html>
